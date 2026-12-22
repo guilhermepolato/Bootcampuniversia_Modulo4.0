@@ -1,5 +1,4 @@
-# 📊 Projeto 4 – Primeiros Passos com Power BI
-# 🌟 Modelagem Dimensional: Star Schema 
+# 📊 Projeto 4 – Modelagem Dimensional: Star Schema 
 
 ## 🎯 Objetivo
 
